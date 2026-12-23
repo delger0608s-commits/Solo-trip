@@ -1,0 +1,2 @@
+# Solo-trip
+Mongolia-Shanghai
